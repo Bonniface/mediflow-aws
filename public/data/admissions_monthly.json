@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-14T06:30:00Z",
+  "months": [
+    { "month": "2025-01", "label": "Jan 25", "total_admissions": 3740, "inpatient": 620, "outpatient": 1910, "emergency": 740, "wellness": 470, "avg_los_days": 4.5, "readmission_rate_pct": 12.6 },
+    { "month": "2025-02", "label": "Feb 25", "total_admissions": 3510, "inpatient": 585, "outpatient": 1790, "emergency": 695, "wellness": 440, "avg_los_days": 4.4, "readmission_rate_pct": 12.4 },
+    { "month": "2025-03", "label": "Mar 25", "total_admissions": 3820, "inpatient": 610, "outpatient": 1980, "emergency": 720, "wellness": 510, "avg_los_days": 4.4, "readmission_rate_pct": 12.3 },
+    { "month": "2025-04", "label": "Apr 25", "total_admissions": 3690, "inpatient": 575, "outpatient": 1930, "emergency": 675, "wellness": 510, "avg_los_days": 4.3, "readmission_rate_pct": 12.1 },
+    { "month": "2025-05", "label": "May 25", "total_admissions": 3760, "inpatient": 580, "outpatient": 1985, "emergency": 665, "wellness": 530, "avg_los_days": 4.3, "readmission_rate_pct": 12.2 },
+    { "month": "2025-06", "label": "Jun 25", "total_admissions": 3640, "inpatient": 560, "outpatient": 1920, "emergency": 650, "wellness": 510, "avg_los_days": 4.2, "readmission_rate_pct": 11.9 },
+    { "month": "2025-07", "label": "Jul 25", "total_admissions": 3710, "inpatient": 570, "outpatient": 1945, "emergency": 685, "wellness": 510, "avg_los_days": 4.2, "readmission_rate_pct": 12.0 },
+    { "month": "2025-08", "label": "Aug 25", "total_admissions": 3840, "inpatient": 595, "outpatient": 2010, "emergency": 705, "wellness": 530, "avg_los_days": 4.3, "readmission_rate_pct": 12.1 },
+    { "month": "2025-09", "label": "Sep 25", "total_admissions": 3920, "inpatient": 605, "outpatient": 2060, "emergency": 695, "wellness": 560, "avg_los_days": 4.2, "readmission_rate_pct": 11.8 },
+    { "month": "2025-10", "label": "Oct 25", "total_admissions": 4050, "inpatient": 635, "outpatient": 2115, "emergency": 730, "wellness": 570, "avg_los_days": 4.3, "readmission_rate_pct": 11.9 },
+    { "month": "2025-11", "label": "Nov 25", "total_admissions": 4120, "inpatient": 660, "outpatient": 2130, "emergency": 770, "wellness": 560, "avg_los_days": 4.4, "readmission_rate_pct": 12.1 },
+    { "month": "2025-12", "label": "Dec 25", "total_admissions": 4290, "inpatient": 705, "outpatient": 2180, "emergency": 835, "wellness": 570, "avg_los_days": 4.5, "readmission_rate_pct": 12.3 },
+    { "month": "2026-01", "label": "Jan 26", "total_admissions": 4180, "inpatient": 680, "outpatient": 2150, "emergency": 800, "wellness": 550, "avg_los_days": 4.3, "readmission_rate_pct": 12.0 },
+    { "month": "2026-02", "label": "Feb 26", "total_admissions": 3890, "inpatient": 630, "outpatient": 2010, "emergency": 735, "wellness": 515, "avg_los_days": 4.2, "readmission_rate_pct": 11.8 },
+    { "month": "2026-03", "label": "Mar 26", "total_admissions": 4090, "inpatient": 645, "outpatient": 2145, "emergency": 740, "wellness": 560, "avg_los_days": 4.2, "readmission_rate_pct": 11.7 },
+    { "month": "2026-04", "label": "Apr 26", "total_admissions": 3950, "inpatient": 615, "outpatient": 2080, "emergency": 705, "wellness": 550, "avg_los_days": 4.1, "readmission_rate_pct": 11.6 },
+    { "month": "2026-05", "label": "May 26", "total_admissions": 3980, "inpatient": 610, "outpatient": 2115, "emergency": 695, "wellness": 560, "avg_los_days": 4.1, "readmission_rate_pct": 11.5 },
+    { "month": "2026-06", "label": "Jun 26", "total_admissions": 3860, "inpatient": 590, "outpatient": 2050, "emergency": 680, "wellness": 540, "avg_los_days": 4.0, "readmission_rate_pct": 11.4 },
+    { "month": "2026-07", "label": "Jul 26", "total_admissions": 3930, "inpatient": 605, "outpatient": 2075, "emergency": 710, "wellness": 540, "avg_los_days": 4.1, "readmission_rate_pct": 11.5 },
+    { "month": "2026-08", "label": "Aug 26", "total_admissions": 4060, "inpatient": 625, "outpatient": 2150, "emergency": 725, "wellness": 560, "avg_los_days": 4.1, "readmission_rate_pct": 11.4 },
+    { "month": "2026-09", "label": "Sep 26", "total_admissions": 4140, "inpatient": 635, "outpatient": 2205, "emergency": 720, "wellness": 580, "avg_los_days": 4.0, "readmission_rate_pct": 11.3 },
+    { "month": "2026-10", "label": "Oct 26", "total_admissions": 4270, "inpatient": 665, "outpatient": 2255, "emergency": 755, "wellness": 595, "avg_los_days": 4.1, "readmission_rate_pct": 11.4 },
+    { "month": "2026-11", "label": "Nov 26", "total_admissions": 4380, "inpatient": 695, "outpatient": 2290, "emergency": 800, "wellness": 595, "avg_los_days": 4.2, "readmission_rate_pct": 11.5 },
+    { "month": "2026-12", "label": "Dec 26", "total_admissions": 4520, "inpatient": 735, "outpatient": 2345, "emergency": 845, "wellness": 595, "avg_los_days": 4.3, "readmission_rate_pct": 11.6 }
+  ]
+}

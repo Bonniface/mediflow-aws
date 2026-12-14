@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-12-14T06:30:00Z",
+  "window_months": 24,
+  "kpis": {
+    "total_patients": 18420,
+    "patients_delta_pct": 6.4,
+    "total_encounters": 94680,
+    "encounters_delta_pct": 8.1,
+    "total_claims_cost_usd": 68450920,
+    "claims_cost_delta_pct": 5.3,
+    "avg_length_of_stay_days": 4.2,
+    "avg_los_delta_days": -0.3,
+    "readmission_rate_30d_pct": 11.8,
+    "readmission_delta_pct": -0.9,
+    "data_quality_score_pct": 99.4,
+    "quality_checks_passed": 11,
+    "quality_checks_total": 12
+  }
+}

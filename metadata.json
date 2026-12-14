@@ -1,0 +1,6 @@
+{
+  "name": "MediFlow Dashboard",
+  "description": "Clinical healthcare analytics and AWS data engineering pipeline observability dashboard powered by synthetic Synthea datasets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

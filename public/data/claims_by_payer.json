@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-12-14T06:30:00Z",
+  "payers": [
+    { "payer": "Medicare", "claim_count": 29450, "avg_claim_cost_usd": 892, "total_cost_usd": 26269400, "covered_pct": 86.4 },
+    { "payer": "Blue Cross Blue Shield", "claim_count": 21340, "avg_claim_cost_usd": 748, "total_cost_usd": 15962320, "covered_pct": 88.2 },
+    { "payer": "UnitedHealthcare", "claim_count": 16210, "avg_claim_cost_usd": 715, "total_cost_usd": 11590150, "covered_pct": 85.7 },
+    { "payer": "Medicaid", "claim_count": 14180, "avg_claim_cost_usd": 612, "total_cost_usd": 8678160, "covered_pct": 91.5 },
+    { "payer": "Aetna", "claim_count": 8920, "avg_claim_cost_usd": 534, "total_cost_usd": 4763280, "covered_pct": 84.1 },
+    { "payer": "Self-Pay / Uninsured", "claim_count": 4580, "avg_claim_cost_usd": 259, "total_cost_usd": 1187610, "covered_pct": 0.0 }
+  ]
+}

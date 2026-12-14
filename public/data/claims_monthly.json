@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-14T06:30:00Z",
+  "months": [
+    { "month": "2025-01", "label": "Jan 25", "total_billed_usd": 2690400, "covered_usd": 2206100, "out_of_pocket_usd": 484300, "claim_count": 3740, "coverage_ratio_pct": 82.0 },
+    { "month": "2025-02", "label": "Feb 25", "total_billed_usd": 2540200, "covered_usd": 2088000, "out_of_pocket_usd": 452200, "claim_count": 3510, "coverage_ratio_pct": 82.2 },
+    { "month": "2025-03", "label": "Mar 25", "total_billed_usd": 2745800, "covered_usd": 2265300, "out_of_pocket_usd": 480500, "claim_count": 3820, "coverage_ratio_pct": 82.5 },
+    { "month": "2025-04", "label": "Apr 25", "total_billed_usd": 2620500, "covered_usd": 2169800, "out_of_pocket_usd": 450700, "claim_count": 3690, "coverage_ratio_pct": 82.8 },
+    { "month": "2025-05", "label": "May 25", "total_billed_usd": 2665100, "covered_usd": 2201400, "out_of_pocket_usd": 463700, "claim_count": 3760, "coverage_ratio_pct": 82.6 },
+    { "month": "2025-06", "label": "Jun 25", "total_billed_usd": 2584000, "covered_usd": 2142100, "out_of_pocket_usd": 441900, "claim_count": 3640, "coverage_ratio_pct": 82.9 },
+    { "month": "2025-07", "label": "Jul 25", "total_billed_usd": 2642900, "covered_usd": 2185700, "out_of_pocket_usd": 457200, "claim_count": 3710, "coverage_ratio_pct": 82.7 },
+    { "month": "2025-08", "label": "Aug 25", "total_billed_usd": 2758400, "covered_usd": 2292200, "out_of_pocket_usd": 466200, "claim_count": 3840, "coverage_ratio_pct": 83.1 },
+    { "month": "2025-09", "label": "Sep 25", "total_billed_usd": 2812000, "covered_usd": 2334000, "out_of_pocket_usd": 478000, "claim_count": 3920, "coverage_ratio_pct": 83.0 },
+    { "month": "2025-10", "label": "Oct 25", "total_billed_usd": 2935600, "covered_usd": 2442400, "out_of_pocket_usd": 493200, "claim_count": 4050, "coverage_ratio_pct": 83.2 },
+    { "month": "2025-11", "label": "Nov 25", "total_billed_usd": 3014200, "covered_usd": 2513800, "out_of_pocket_usd": 500400, "claim_count": 4120, "coverage_ratio_pct": 83.4 },
+    { "month": "2025-12", "label": "Dec 25", "total_billed_usd": 3180500, "covered_usd": 2662100, "out_of_pocket_usd": 518400, "claim_count": 4290, "coverage_ratio_pct": 83.7 },
+    { "month": "2026-01", "label": "Jan 26", "total_billed_usd": 3064800, "covered_usd": 2559100, "out_of_pocket_usd": 505700, "claim_count": 4180, "coverage_ratio_pct": 83.5 },
+    { "month": "2026-02", "label": "Feb 26", "total_billed_usd": 2825400, "covered_usd": 2367700, "out_of_pocket_usd": 457700, "claim_count": 3890, "coverage_ratio_pct": 83.8 },
+    { "month": "2026-03", "label": "Mar 26", "total_billed_usd": 2945000, "covered_usd": 2473800, "out_of_pocket_usd": 471200, "claim_count": 4090, "coverage_ratio_pct": 84.0 },
+    { "month": "2026-04", "label": "Apr 26", "total_billed_usd": 2841200, "covered_usd": 2383800, "out_of_pocket_usd": 457400, "claim_count": 3950, "coverage_ratio_pct": 83.9 },
+    { "month": "2026-05", "label": "May 26", "total_billed_usd": 2852600, "covered_usd": 2399000, "out_of_pocket_usd": 453600, "claim_count": 3980, "coverage_ratio_pct": 84.1 },
+    { "month": "2026-06", "label": "Jun 26", "total_billed_usd": 2768100, "covered_usd": 2333500, "out_of_pocket_usd": 434600, "claim_count": 3860, "coverage_ratio_pct": 84.3 },
+    { "month": "2026-07", "label": "Jul 26", "total_billed_usd": 2834500, "covered_usd": 2386600, "out_of_pocket_usd": 447900, "claim_count": 3930, "coverage_ratio_pct": 84.2 },
+    { "month": "2026-08", "label": "Aug 26", "total_billed_usd": 2928900, "covered_usd": 2472000, "out_of_pocket_usd": 456900, "claim_count": 4060, "coverage_ratio_pct": 84.4 },
+    { "month": "2026-09", "label": "Sep 26", "total_billed_usd": 2992400, "covered_usd": 2528600, "out_of_pocket_usd": 463800, "claim_count": 4140, "coverage_ratio_pct": 84.5 },
+    { "month": "2026-10", "label": "Oct 26", "total_billed_usd": 3104800, "covered_usd": 2629800, "out_of_pocket_usd": 475000, "claim_count": 4270, "coverage_ratio_pct": 84.7 },
+    { "month": "2026-11", "label": "Nov 26", "total_billed_usd": 3212500, "covered_usd": 2724200, "out_of_pocket_usd": 488300, "claim_count": 4380, "coverage_ratio_pct": 84.8 },
+    { "month": "2026-12", "label": "Dec 26", "total_billed_usd": 3341120, "covered_usd": 2840000, "out_of_pocket_usd": 501120, "claim_count": 4520, "coverage_ratio_pct": 85.0 }
+  ],
+  "cost_distribution": [
+    { "bucket": "$0–$250", "claim_count": 28410, "share_pct": 30.0, "total_cost_usd": 4829700 },
+    { "bucket": "$250–$500", "claim_count": 24620, "share_pct": 26.0, "total_cost_usd": 9109400 },
+    { "bucket": "$500–$1,000", "claim_count": 19880, "share_pct": 21.0, "total_cost_usd": 14313600 },
+    { "bucket": "$1,000–$2,500", "claim_count": 13250, "share_pct": 14.0, "total_cost_usd": 20140000 },
+    { "bucket": "$2,500–$5,000", "claim_count": 5680, "share_pct": 6.0, "total_cost_usd": 12496000 },
+    { "bucket": "$5,000+", "claim_count": 2840, "share_pct": 3.0, "total_cost_usd": 7562220 }
+  ]
+}

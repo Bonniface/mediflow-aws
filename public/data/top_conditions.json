@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-14T06:30:00Z",
+  "conditions": [
+    { "condition": "Essential Hypertension", "snomed_code": "59621000", "patient_count": 5840, "prevalence_pct": 31.7, "avg_encounters_per_patient": 4.8 },
+    { "condition": "Acute Upper Respiratory Infection", "snomed_code": "54150009", "patient_count": 5290, "prevalence_pct": 28.7, "avg_encounters_per_patient": 2.1 },
+    { "condition": "Hyperlipidemia", "snomed_code": "55822004", "patient_count": 4650, "prevalence_pct": 25.2, "avg_encounters_per_patient": 3.4 },
+    { "condition": "Type 2 Diabetes Mellitus", "snomed_code": "44054006", "patient_count": 4120, "prevalence_pct": 22.4, "avg_encounters_per_patient": 5.6 },
+    { "condition": "Community-Acquired Pneumonia", "snomed_code": "233604007", "patient_count": 3890, "prevalence_pct": 21.1, "avg_encounters_per_patient": 2.8 },
+    { "condition": "Urinary Tract Infection", "snomed_code": "68566005", "patient_count": 3420, "prevalence_pct": 18.6, "avg_encounters_per_patient": 2.3 },
+    { "condition": "Asthma", "snomed_code": "195967001", "patient_count": 2640, "prevalence_pct": 14.3, "avg_encounters_per_patient": 3.9 },
+    { "condition": "Osteoarthritis of Knee", "snomed_code": "239873007", "patient_count": 2490, "prevalence_pct": 13.5, "avg_encounters_per_patient": 3.1 },
+    { "condition": "Congestive Heart Failure", "snomed_code": "42343007", "patient_count": 2310, "prevalence_pct": 12.5, "avg_encounters_per_patient": 6.4 },
+    { "condition": "Major Depressive Disorder", "snomed_code": "370143000", "patient_count": 2180, "prevalence_pct": 11.8, "avg_encounters_per_patient": 4.2 }
+  ]
+}

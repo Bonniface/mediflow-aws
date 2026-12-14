@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-14T06:30:00Z",
+  "diagnoses": [
+    { "rank": 1, "code": "I10", "description": "Essential (primary) hypertension", "category": "Cardiovascular", "encounter_count": 11420, "unique_patients": 5840, "avg_los_days": 2.9, "total_cost_usd": 6420100 },
+    { "rank": 2, "code": "E11.9", "description": "Type 2 diabetes mellitus without complications", "category": "Endocrine", "encounter_count": 8910, "unique_patients": 4120, "avg_los_days": 3.4, "total_cost_usd": 5380400 },
+    { "rank": 3, "code": "J06.9", "description": "Acute upper respiratory infection", "category": "Respiratory", "encounter_count": 7840, "unique_patients": 5290, "avg_los_days": 1.4, "total_cost_usd": 2195200 },
+    { "rank": 4, "code": "E78.5", "description": "Hyperlipidemia, unspecified", "category": "Endocrine", "encounter_count": 6920, "unique_patients": 4650, "avg_los_days": 1.8, "total_cost_usd": 2491200 },
+    { "rank": 5, "code": "J18.9", "description": "Pneumonia, unspecified organism", "category": "Respiratory", "encounter_count": 5140, "unique_patients": 3890, "avg_los_days": 5.1, "total_cost_usd": 8245000 },
+    { "rank": 6, "code": "I50.9", "description": "Heart failure, unspecified", "category": "Cardiovascular", "encounter_count": 4680, "unique_patients": 2310, "avg_los_days": 5.8, "total_cost_usd": 9840600 },
+    { "rank": 7, "code": "N39.0", "description": "Urinary tract infection, site not specified", "category": "Genitourinary", "encounter_count": 4390, "unique_patients": 3420, "avg_los_days": 2.6, "total_cost_usd": 3120800 },
+    { "rank": 8, "code": "J45.909", "description": "Unspecified asthma, uncomplicated", "category": "Respiratory", "encounter_count": 4120, "unique_patients": 2640, "avg_los_days": 2.1, "total_cost_usd": 2864000 },
+    { "rank": 9, "code": "F32.9", "description": "Major depressive disorder, single episode", "category": "Behavioral Health", "encounter_count": 3760, "unique_patients": 2180, "avg_los_days": 3.2, "total_cost_usd": 2410900 },
+    { "rank": 10, "code": "M17.9", "description": "Osteoarthritis of knee, unspecified", "category": "Musculoskeletal", "encounter_count": 3510, "unique_patients": 2490, "avg_los_days": 3.7, "total_cost_usd": 4950300 }
+  ]
+}

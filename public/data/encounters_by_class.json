@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-14T06:30:00Z",
+  "classes": [
+    {
+      "encounter_class": "Inpatient",
+      "count": 15030,
+      "share_pct": 15.9,
+      "total_cost_usd": 36480240,
+      "avg_cost_usd": 2427,
+      "avg_los_days": 4.2
+    },
+    {
+      "encounter_class": "Outpatient",
+      "count": 49625,
+      "share_pct": 52.4,
+      "total_cost_usd": 17368750,
+      "avg_cost_usd": 350,
+      "avg_los_days": 0.2
+    },
+    {
+      "encounter_class": "Emergency",
+      "count": 17265,
+      "share_pct": 18.2,
+      "total_cost_usd": 12258150,
+      "avg_cost_usd": 710,
+      "avg_los_days": 0.7
+    },
+    {
+      "encounter_class": "Wellness",
+      "count": 12760,
+      "share_pct": 13.5,
+      "total_cost_usd": 2343780,
+      "avg_cost_usd": 184,
+      "avg_los_days": 0.1
+    }
+  ]
+}

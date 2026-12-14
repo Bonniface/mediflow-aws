@@ -1,0 +1,213 @@
+{
+  "generated_at": "2026-12-14T06:30:00Z",
+  "last_successful_run": "2026-12-14T06:28:14Z",
+  "run_id": "glue-mediflow-prod-20261214-0615",
+  "duration_seconds": 184,
+  "overall_status": "healthy",
+  "data_quality_score_pct": 99.4,
+  "total_rows_processed": 1284920,
+  "tables": [
+    {
+      "table_name": "patients",
+      "layer": "Curated Parquet (Snappy)",
+      "rows_processed": 18420,
+      "null_rate_pct": 0.0,
+      "last_updated": "2026-12-14T06:26:40Z",
+      "status": "pass"
+    },
+    {
+      "table_name": "encounters",
+      "layer": "Curated Parquet (Snappy)",
+      "rows_processed": 94680,
+      "null_rate_pct": 0.12,
+      "last_updated": "2026-12-14T06:27:05Z",
+      "status": "pass"
+    },
+    {
+      "table_name": "conditions",
+      "layer": "Curated Parquet (Snappy)",
+      "rows_processed": 168410,
+      "null_rate_pct": 0.04,
+      "last_updated": "2026-12-14T06:27:22Z",
+      "status": "pass"
+    },
+    {
+      "table_name": "claims",
+      "layer": "Curated Parquet (Snappy)",
+      "rows_processed": 142310,
+      "null_rate_pct": 0.18,
+      "last_updated": "2026-12-14T06:27:44Z",
+      "status": "pass"
+    },
+    {
+      "table_name": "medications",
+      "layer": "Curated Parquet (Snappy)",
+      "rows_processed": 241800,
+      "null_rate_pct": 0.21,
+      "last_updated": "2026-12-14T06:27:58Z",
+      "status": "pass"
+    },
+    {
+      "table_name": "observations",
+      "layer": "Curated Parquet (Snappy)",
+      "rows_processed": 619300,
+      "null_rate_pct": 0.35,
+      "last_updated": "2026-12-14T06:28:14Z",
+      "status": "pass"
+    }
+  ],
+  "quality_checks": [
+    {
+      "id": "chk-completeness-patients",
+      "category": "Completeness",
+      "check_name": "Patient ID, birth_date, and gender non-null",
+      "table": "patients",
+      "rule": "0% missing required demographic fields",
+      "measured_value": "100.0% complete",
+      "status": "pass"
+    },
+    {
+      "id": "chk-completeness-encounters",
+      "category": "Completeness",
+      "check_name": "Encounter class and start_time populated",
+      "table": "encounters",
+      "rule": ">= 99.5% completeness required",
+      "measured_value": "99.9% complete",
+      "status": "pass"
+    },
+    {
+      "id": "chk-completeness-payer",
+      "category": "Completeness",
+      "check_name": "Secondary payer code populated on Emergency claims",
+      "table": "claims",
+      "rule": "< 0.1% missing secondary payer",
+      "measured_value": "0.14% missing (within 1.0% soft threshold)",
+      "status": "warn"
+    },
+    {
+      "id": "chk-duplicates-patients",
+      "category": "Duplicates",
+      "check_name": "Unique patient_id primary key constraint",
+      "table": "patients",
+      "rule": "0 duplicate patient UUIDs",
+      "measured_value": "0 duplicates",
+      "status": "pass"
+    },
+    {
+      "id": "chk-duplicates-encounters",
+      "category": "Duplicates",
+      "check_name": "Unique encounter_id after incremental merge",
+      "table": "encounters",
+      "rule": "0 duplicate encounter UUIDs",
+      "measured_value": "0 duplicates",
+      "status": "pass"
+    },
+    {
+      "id": "chk-duplicates-claims",
+      "category": "Duplicates",
+      "check_name": "Deduplicated claim transaction lines",
+      "table": "claims",
+      "rule": "0 duplicate claim_id + line_item",
+      "measured_value": "0 duplicates",
+      "status": "pass"
+    },
+    {
+      "id": "chk-dates-encounters",
+      "category": "Valid Dates",
+      "check_name": "Encounter stop_time >= start_time",
+      "table": "encounters",
+      "rule": "100% chronologically valid intervals",
+      "measured_value": "100.0% valid",
+      "status": "pass"
+    },
+    {
+      "id": "chk-dates-birth",
+      "category": "Valid Dates",
+      "check_name": "Patient birth_date <= encounter start_time",
+      "table": "patients",
+      "rule": "No encounters preceding birth",
+      "measured_value": "100.0% valid",
+      "status": "pass"
+    },
+    {
+      "id": "chk-dates-window",
+      "category": "Valid Dates",
+      "check_name": "No future-dated claims beyond batch cutoff",
+      "table": "claims",
+      "rule": "service_date <= 2026-12-14",
+      "measured_value": "100.0% valid",
+      "status": "pass"
+    },
+    {
+      "id": "chk-referential-encounters",
+      "category": "Referential Integrity",
+      "check_name": "Every encounter maps to an existing patient_id",
+      "table": "encounters",
+      "rule": "0 orphaned encounter records",
+      "measured_value": "0 orphans",
+      "status": "pass"
+    },
+    {
+      "id": "chk-financial-nonnegative",
+      "category": "Value Range",
+      "check_name": "Claim billed and covered amounts >= $0.00",
+      "table": "claims",
+      "rule": "No negative financial amounts",
+      "measured_value": "100.0% non-negative",
+      "status": "pass"
+    },
+    {
+      "id": "chk-coding-icd10",
+      "category": "Schema & Coding",
+      "check_name": "Valid diagnosis code format in top aggregations",
+      "table": "conditions",
+      "rule": "Matches ICD-10 / SNOMED CT pattern",
+      "measured_value": "100.0% valid",
+      "status": "pass"
+    }
+  ],
+  "architecture_stages": [
+    {
+      "step": 1,
+      "name": "Synthea",
+      "service": "Synthetic Patient Generator",
+      "artifact": "Raw FHIR / CSV bundles",
+      "detail": "Generates realistic longitudinal EHR records with zero PHI."
+    },
+    {
+      "step": 2,
+      "name": "S3 Raw",
+      "service": "Amazon S3 (Landing Zone)",
+      "artifact": "Partitioned CSV / NDJSON",
+      "detail": "Immutable ingestion landing bucket partitioned by batch date."
+    },
+    {
+      "step": 3,
+      "name": "Glue",
+      "service": "AWS Glue (PySpark ETL)",
+      "artifact": "DQ Checks + Normalization",
+      "detail": "Cleans schemas, enforces quality gates, and writes Parquet."
+    },
+    {
+      "step": 4,
+      "name": "S3 Curated",
+      "service": "Amazon S3 (Analytics Lake)",
+      "artifact": "Snappy Parquet Tables",
+      "detail": "Columnar clinical tables optimized for analytical queries."
+    },
+    {
+      "step": 5,
+      "name": "Athena",
+      "service": "Amazon Athena + EventBridge",
+      "artifact": "Pre-aggregated JSON",
+      "detail": "Scheduled SQL rollups export lightweight static JSON to S3."
+    },
+    {
+      "step": 6,
+      "name": "Dashboard",
+      "service": "MediFlow Web App",
+      "artifact": "Static HTTPS Client",
+      "detail": "Fetches curated JSON directly over HTTPS with zero backend."
+    }
+  ]
+}

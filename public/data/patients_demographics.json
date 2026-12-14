@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-12-14T06:30:00Z",
+  "summary": {
+    "total_patients": 18420,
+    "active_patients_12m": 14890,
+    "median_age": 46.2,
+    "female_pct": 51.8,
+    "male_pct": 47.4,
+    "other_pct": 0.8
+  },
+  "age_gender_groups": [
+    { "age_group": "0–17", "female": 1410, "male": 1480, "other": 18, "total": 2908, "share_pct": 15.8 },
+    { "age_group": "18–34", "female": 1985, "male": 1840, "other": 42, "total": 3867, "share_pct": 21.0 },
+    { "age_group": "35–49", "female": 2060, "male": 1915, "other": 38, "total": 4013, "share_pct": 21.8 },
+    { "age_group": "50–64", "female": 2010, "male": 1860, "other": 29, "total": 3899, "share_pct": 21.2 },
+    { "age_group": "65–79", "female": 1420, "male": 1245, "other": 16, "total": 2681, "share_pct": 14.5 },
+    { "age_group": "80+", "female": 655, "male": 392, "other": 5, "total": 1052, "share_pct": 5.7 }
+  ]
+}
